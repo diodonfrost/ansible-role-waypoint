@@ -5,6 +5,7 @@
     - name: Windows | waypoint should be functionnal
       ansible.windows.win_command: waypoint --version
       register: waypoint_result
+      changed_when: false
 
     - name: Windows | Verify commands outputs
       ansible.builtin.assert:

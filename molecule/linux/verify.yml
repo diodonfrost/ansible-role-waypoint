@@ -5,6 +5,7 @@
     - name: Linux | waypoint should be functionnal
       ansible.builtin.command: waypoint --version
       register: waypoint_result
+      changed_when: false
 
     - name: Linux | Verify commands outputs
       ansible.builtin.assert:
