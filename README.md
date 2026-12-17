@@ -7,7 +7,7 @@ This role provide a compliance for install waypoint on your target host.
 
 ## Requirements
 
-None.
+This role requires ansible-core 2.19 or later.
 
 ## Role Variables
 
@@ -62,7 +62,7 @@ This role can also install a specific version of waypoint.
 - hosts: localhost
   become: true
   roles:
-    - role: ansible-role-waypoint
+    - role: diodonfrost.waypoint
       vars:
         waypoint_version: 0.11.2
 ```
