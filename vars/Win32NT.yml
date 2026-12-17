@@ -1,4 +1,4 @@
 ---
 # vars file for waypoint in Windows system
-_waypoint_pkg_url: "https://releases.hashicorp.com/waypoint/{{ _waypoint_version }}/waypoint_{{ _waypoint_version }}_windows_{{ _base_arch[ansible_facts['architecture']] | default('amd64') }}.zip"
+_waypoint_pkg_url: "https://releases.hashicorp.com/waypoint/{{ _waypoint_version }}/waypoint_{{ _waypoint_version }}_windows_{{ _waypoint_arch }}.zip"
 _waypoint_path: C:\HashiCorp\waypoint\bin\
